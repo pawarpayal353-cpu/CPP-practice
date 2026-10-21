@@ -9,6 +9,13 @@ private:
 public:
     int d, e;
     void setData(int a1, int b1, int c1);
+    void setData(int a1, int b1, int c1)
+    {
+        a = a1;
+        b = b1;
+        c = c1;
+    }
+    void getdata();
     void getData()
     {
         cout << "The value of a is " << a << endl;
@@ -19,26 +26,20 @@ public:
     }
 };
 
-void Employee ::setData(int a1, int b1, int c1)
-{
-    a = a1;
-    b = b1;
-    c = c1;
-}
 
 int main()
 {
     Employee Payal;
+    Payal.setData(1, 2, 3);
     Payal.d = 78;
     Payal.e = 56;
-    Payal.setData(1, 2, 3);
     Payal.getData();
 
-    // Employee Gauri;
-    // Gauri.d=66;
-    // Gauri.e=45;
-    // Gauri.setData(6,7,9);
-    // Gauri.getData();
+    Employee Gauri;
+    Gauri.setData(6,7,9);
+    Gauri.d=66;
+    Gauri.e=45;
+    Gauri.getData();
 
     return 0;
 }
